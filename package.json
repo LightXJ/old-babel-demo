@@ -1,0 +1,23 @@
+{
+  "name": "old-babel-demo",
+  "version": "1.0.0",
+  "description": "演示老版本Babel不支持Promise.try的示例",
+  "main": "index.js",
+  "scripts": {
+    "build": "babel src -d lib",
+    "start": "node lib/index.js",
+    "dev": "babel src -d lib --watch"
+  },
+  "devDependencies": {
+    "babel-cli": "^6.26.0",
+    "babel-preset-es2015": "^6.24.1",
+    "babel-preset-stage-0": "^6.24.1"
+  },
+  "dependencies": {
+    "babel-polyfill": "^6.26.0"
+  },
+  "keywords": ["babel", "promise", "es6", "transpilation"],
+  "author": "",
+  "license": "MIT"
+}
+
